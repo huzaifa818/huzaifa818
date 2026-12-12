@@ -11,9 +11,14 @@ Assalam-o-Alaikum, I am Muhammad Huzaifa Khan, a cybersecurity researcher from R
 - Building open-source security tools in Python
 - Red team operations and security research
 
-## Featured project
+## Featured projects
 
 - [FlareTracer](https://github.com/huzaifa818/FlareTracer) - Cloudflare origin IP discovery tool for bug bounty, OSINT, and authorized pentesting. Passive-first recon using Certificate Transparency logs and passive DNS, with subdomain bruteforce and Tor support.
+- [Discord C2](https://github.com/huzaifa818/Discord_c2_V3) - Command and control framework research using Discord as a communication channel, built for red team learning and authorized lab testing.
+- [SAMS](https://github.com/huzaifa818/SAMS_APP) - Student Attendance Management System, a Flutter and Firebase app with facial-recognition attendance and geolocation-based verification.
+- [Cyberfox Extension](https://github.com/huzaifa818/Cyberfox-Extension) - Browser extension project for security-focused browsing workflows.
+- [SQL Injection PoC](https://github.com/huzaifa818/sql-injection-poc) - Proof-of-concept research on SQL injection vulnerabilities for learning and authorized testing.
+- [SecureCodeNex](https://github.com/huzaifa818/securecodenex) - Secure software engineering and cybersecurity solutions website.
 
 ## Skills
 
